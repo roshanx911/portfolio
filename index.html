@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roshan Weerakkodi | Full-Stack Developer</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+<meta name="Roshan Weerakkodi" content="Hi there, I am a focused and enthusiastic developer with a keen interest in full stack development. By comprehensive exposure to the underlying concepts and applying them vividly to various projects, my love for these domains came into being. I am a passionate individual who thrives to build and apply algorithms to solve real-world industry problems. »»">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#061511;--surf:#0c2720;--ink:#eaf2ee;--mut:#93aca3;--brand:#14705d;--acc:#25d366;--line:#1b3a31;--on:#fff;--soft:#0e2a23;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92%);margin:auto}
+.bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--acc);transform:scaleX(0);transform-origin:0 50%;z-index:70}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;padding:14px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--surf) 85%,transparent);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:10px 12px 10px 22px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:-.02em}.logo i{color:var(--acc);font-style:normal}
+.links{display:flex;gap:28px;font-weight:600;font-size:.93rem;color:var(--mut)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:700;font-size:.95rem;border:1.5px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,66,56,.3)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.sm{padding:10px 20px}
+.burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;color:var(--ink)}
+.burger span{display:block;width:22px;height:2px;background:currentColor;margin:5px auto;transition:.3s}
+.hero{padding:70px 0 90px;text-align:center;position:relative}
+.pill{display:inline-block;background:var(--soft);border:1px solid var(--line);padding:7px 16px;border-radius:999px;font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.04em}
+@media (prefers-color-scheme:dark){.pill{color:var(--acc)}}
+h1{font-size:clamp(2.3rem,6.4vw,5rem);line-height:1.05;letter-spacing:-.04em;margin:22px auto 20px;max-width:900px;font-weight:800}
+h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}h1 .w span{display:inline-block}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{max-width:600px;margin:0 auto 32px;color:var(--mut);font-size:clamp(1rem,2vw,1.2rem)}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stage{position:relative;height:600px;margin-top:30px}
+#globe{position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(600px,94vw);height:min(600px,94vw);display:block}
+.hero:before{content:"";position:absolute;left:50%;top:45%;width:1000px;height:1000px;max-width:150%;transform:translateX(-50%);background:radial-gradient(circle,rgba(37,211,102,.10),transparent 60%);pointer-events:none}
+.card{position:absolute;background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:18px 20px;text-align:left;box-shadow:0 24px 50px -20px rgba(13,66,56,.35);font-size:.88rem}
+.card b{display:block;font-size:1.02rem}.card small{color:var(--mut)}
+.c1{left:3%;top:70px;width:250px}.c2{left:50%;bottom:0;width:280px;margin-left:-140px;z-index:2}.c3{right:3%;top:40px;width:240px}.c4{right:7%;bottom:110px;width:230px}.c5{left:7%;bottom:110px;width:220px}
+.card{background:color-mix(in srgb,var(--surf) 88%,transparent);backdrop-filter:blur(8px);box-shadow:0 24px 50px -20px rgba(0,0,0,.7)}
+.pill,.eyebrow,.tag,.score span{color:var(--acc)!important}.tag,.score span{background:var(--bg)}
+.type{font-size:clamp(1.15rem,2.8vw,1.8rem);font-weight:700;margin:0 0 16px;min-height:1.6em}
+#typed{color:var(--acc)}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--acc);margin-left:3px;vertical-align:-.2em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+/* ===== sections below hero: background fx + hover ===== */
+.below{position:relative}
+.below section,.below footer,.mq{position:relative;z-index:1}.hero{z-index:1}
+.o4{right:4%;top:0}
+.nav{position:relative;transition:border-color .3s,box-shadow .3s}.nav:hover{border-color:var(--acc);box-shadow:0 12px 40px -14px rgba(37,211,102,.4)}
+.burger{transition:color .25s}.burger:hover{color:var(--acc)}
+.links a{position:relative;transition:color .25s}.links a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .3s}.links a:hover:after{transform:scaleX(1)}
+.logo{transition:letter-spacing .3s}.logo:hover{letter-spacing:.04em}.logo i{display:inline-block;transition:transform .3s}.logo:hover i{transform:scale(1.5) translateY(-2px)}
+.pill{transition:box-shadow .3s,transform .3s}.pill:hover{box-shadow:0 0 24px rgba(37,211,102,.35);transform:scale(1.05)}
+h1 .w span{transition:color .25s,text-shadow .25s}h1 .w:hover span{color:var(--acc);text-shadow:0 0 24px rgba(37,211,102,.5)}
+h2{transition:color .3s}h2:hover{color:var(--acc)}
+.track span{display:inline-block;transition:color .25s,transform .25s}.track span:hover{color:var(--acc)!important;transform:scale(1.12)}
+.card{transition:border-color .3s}.card:hover{border-color:var(--acc)}
+.fx{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.gridbg,.gridhi{position:absolute;inset:0;background-size:64px 64px}
+.gridbg{background-image:linear-gradient(rgba(37,211,102,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(37,211,102,.055) 1px,transparent 1px);-webkit-mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(transparent,#000 6%,#000 94%,transparent)}
+.gridhi{background-image:linear-gradient(rgba(37,211,102,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(37,211,102,.4) 1px,transparent 1px);-webkit-mask-image:radial-gradient(230px circle at var(--sx,-999px) var(--sy,-999px),#000,transparent);mask-image:radial-gradient(230px circle at var(--sx,-999px) var(--sy,-999px),#000,transparent)}
+.orb{position:absolute;width:min(520px,85vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(37,211,102,.22),rgba(20,112,93,.10) 45%,transparent 70%)}
+.o1{left:-8%;top:4%}.o2{right:-10%;top:36%}.o3{left:10%;top:68%}
+.spot{position:absolute;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;background:radial-gradient(circle,rgba(37,211,102,.14),transparent 60%);opacity:0}
+.dots{position:absolute;inset:0}.dots i{position:absolute;border-radius:50%;background:var(--acc);box-shadow:0 0 8px var(--acc);opacity:0}
+.ring{position:fixed;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid var(--acc);border-radius:50%;pointer-events:none;z-index:80;opacity:0}
+@media (hover:none){.ring{display:none}}
+.panel,.proj,.item,.stats>div{position:relative}
+.glow::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(37,211,102,.16),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.glow:hover::after{opacity:1}
+.btn{transition:box-shadow .25s}.btn:hover{transform:none}
+.txt li{transition:transform .3s,color .3s}.txt li:hover{transform:translateX(8px);color:var(--acc)}
+.item{transition:border-color .3s,background .3s}.item:hover{border-color:var(--acc)}
+.proj:hover,.plan:hover{border-color:var(--acc)}
+.plan{transition:border-color .3s}
+.proj h4:after{content:" →";display:inline-block;opacity:0;transform:translateX(-8px);transition:.3s;color:var(--acc)}
+.proj:hover h4:after{opacity:1;transform:none}
+.thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-100%);transition:transform .9s}
+.proj:hover .thumb:after{transform:translateX(100%)}
+.stats>div{transition:transform .35s cubic-bezier(.2,.8,.2,1);border-radius:20px;padding:10px}.stats>div:hover{transform:translateY(-8px) scale(1.06)}
+.sw button{transition:color .25s}.sw button:not(.on):hover{color:var(--acc)}
+footer nav a{transition:color .25s,transform .25s}footer nav a:hover{color:var(--acc);transform:translateY(-3px)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--acc);margin-right:6px}
+.code{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;line-height:1.7;color:var(--mut)}.code u{text-decoration:none;color:var(--acc)}
+.score{display:flex;gap:10px;margin-top:8px}.score span{flex:1;text-align:center;border-radius:12px;background:var(--soft);padding:8px 0;font-weight:800;color:var(--brand)}
+@media (prefers-color-scheme:dark){.score span{color:var(--acc)}}
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;background:var(--surf)}
+.track{display:flex;width:max-content;font-weight:800;font-size:1.25rem;color:var(--mut);white-space:nowrap}
+.grp{display:flex;gap:56px;padding-right:56px}
+.track span:nth-child(odd){color:var(--ink)}
+section{padding:90px 0}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+@media (prefers-color-scheme:dark){.eyebrow{color:var(--acc)}}
+h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;letter-spacing:-.03em;margin:10px 0 14px;font-weight:800}
+.sub{color:var(--mut);max-width:620px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:70px}
+.row.rev .txt{order:2}
+.txt h3{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.02em;margin:8px 0 12px}
+.txt p{color:var(--mut)}
+.txt ul{padding:0;list-style:none;margin:16px 0 0;display:grid;gap:8px;font-weight:600}
+.txt li:before{content:"✓";color:var(--acc);font-weight:800;margin-right:10px}
+.panel{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:28px;min-height:300px;display:grid;gap:12px;align-content:center}
+.item{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;gap:10px;font-size:.9rem;align-items:center}
+.tag{font-size:.74rem;font-weight:800;background:var(--soft);color:var(--brand);padding:4px 10px;border-radius:999px}
+@media (prefers-color-scheme:dark){.tag{color:var(--acc);background:var(--bg)}}
+.stats{background:var(--brand);color:#fff;border-radius:36px;padding:60px 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stats b{display:block;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.03em;line-height:1.1}.stats span{opacity:.8;font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.proj{background:var(--surf);border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:box-shadow .3s;will-change:transform}
+.proj:hover{box-shadow:0 30px 50px -24px rgba(13,66,56,.4)}
+.thumb{height:190px;position:relative;overflow:hidden}
+.thumb i{position:absolute;inset:auto 18px 18px;height:70%;border-radius:14px 14px 0 0;background:rgba(255,255,255,.92);box-shadow:0 10px 30px rgba(0,0,0,.2);transition:transform .5s}
+.proj:hover .thumb i{transform:translateY(-12px)}
+.thumb i:before{content:"";position:absolute;left:14px;top:14px;width:40%;height:10px;border-radius:6px;background:#cfd8d4;box-shadow:0 22px 0 #e3e9e6,0 44px 0 #e3e9e6}
+.pb{padding:20px 22px 24px}.pb h4{margin:6px 0 4px;font-size:1.15rem}.pb p{margin:0;color:var(--mut);font-size:.9rem}
+.sw{display:flex;justify-content:center;margin-top:30px;gap:8px;background:var(--soft);width:max-content;margin-inline:auto;padding:5px;border-radius:999px;border:1px solid var(--line)}
+.sw button{border:0;background:none;color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;padding:9px 20px;border-radius:999px;cursor:pointer}
+.sw button.on{background:var(--brand);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.plan{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:32px 28px;position:relative}
+.plan.pop{border:2px solid var(--brand);transform:translateY(-10px)}
+.plan.pop:before{content:"Most popular";position:absolute;top:-13px;left:28px;background:var(--acc);color:#04301f;font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:999px}
+.plan h3{margin:0}.price{font-size:2.3rem;font-weight:800;letter-spacing:-.03em;margin:10px 0 4px}.price small{font-size:.85rem;color:var(--mut);font-weight:600}
+.plan ul{list-style:none;padding:0;margin:18px 0 26px;display:grid;gap:10px;color:var(--mut);font-size:.93rem}
+.plan li:before{content:"✓";color:var(--acc);font-weight:800;margin-right:10px}
+.plan .btn{width:100%;justify-content:center}
+.final{background:var(--brand);color:#fff;border-radius:40px;padding:80px 30px;text-align:center;position:relative;overflow:hidden}
+.final h2{max-width:700px;margin-inline:auto}.final p{opacity:.85;max-width:520px;margin:0 auto 30px}
+.final .btn{background:#fff;color:#0d4238;border-color:#fff}.final .btn.ghost{background:transparent;color:#fff}
+.blob{position:absolute;border-radius:50%;background:var(--acc);opacity:.18;filter:blur(40px)}
+footer{padding:50px 0 100px;text-align:center;color:var(--mut);font-size:.92rem}
+footer nav{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:16px 0;font-weight:600}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-size:1.6rem;box-shadow:0 12px 30px rgba(37,211,102,.5);z-index:55}
+@media (max-width:900px){
+.links,.nav>.btn{display:none}.burger{display:block}
+.nav.open .links{display:flex;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:var(--surf);border:1px solid var(--line);border-radius:24px;padding:22px;gap:16px}
+.nav{position:relative}
+.row{grid-template-columns:1fr;gap:30px}.row.rev .txt{order:0}
+.grid,.plans{grid-template-columns:1fr}.plan.pop{transform:none}
+.stats{grid-template-columns:repeat(2,1fr);padding:40px 20px}
+.stage{height:auto;display:grid;gap:14px;margin-top:40px}.card{position:static;width:auto!important;margin:0!important}
+section{padding:60px 0}.c4,.c5{display:none}#globe{position:static;transform:none;margin:0 auto}}
+.pb ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:7px;font-size:.88rem;color:var(--mut)}
+.pb li:before{content:"✓";color:var(--acc);font-weight:800;margin-right:9px}
+.quote{display:inline-block;margin-top:18px;font-weight:800;color:var(--acc);font-size:.92rem}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="below"><div class="fx"><div class="gridbg"></div><div class="gridhi"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div><div class="spot"></div><div class="dots" id="dots"></div></div>
+<header><div class="wrap"><div class="nav" id="nav">
+<a class="logo" href="#top">roshanx911</a>
+<div class="links"><a href="#about">Approach</a><a href="#work">Work</a><a href="#plans">Packages</a><a href="#contact">Contact</a></div>
+<a class="btn sm" href="https://911x.io/contact/" target="_blank">Hire Me</a>
+<button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</div></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<span class="pill" id="pill">● AVAILABLE FOR NEW PROJECTS</span>
+<h1 id="h1">I build fast, beautiful <em>web products</em> that people love.</h1>
+<div class="type" id="type">I’m Roshan, a <span id="typed">Full-Stack Web Developer</span><i class="caret"></i></div>
+<p class="lead" id="lead">Full-stack developer crafting responsive websites, web apps and animated interfaces for ambitious brands and startups.</p>
+<div class="cta" id="cta"><a class="btn" href="#work">See how works →</a><a class="btn ghost" href="#contact">Let’s talk</a></div>
+<div class="stage" id="stage">
+<canvas id="globe" aria-label="Rotating Earth"></canvas>
+<div class="card c1" data-d="30"><small>New project</small><b>E-commerce redesign</b><small>Launched · +38% conversions</small></div>
+<div class="card c2" data-d="14"><small><span class="dot"></span>Life-Cycle.js</small><div class="code"><u>const</u> dev = {<br>&nbsp;&nbsp;focus: “performance”,<br>&nbsp;&nbsp;stack: [“Design”, “Code”, “Launch”],<br>&nbsp;&nbsp;coffee: Infinity<br>}</div></div>
+<div class="card c3" data-d="24"><small>Lighthouse score</small><div class="score"><span>100</span><span>98</span><span>100</span></div></div>
+<div class="card c4" data-d="40"><small>Client message</small><b>“Delivered ahead of schedule.”</b></div>
+<div class="card c5" data-d="20"><small>Deploy</small><b><span class="dot"></span>Live in production</b></div>
+</div></div>
+
+<div class="mq"><div class="track" id="track"></div></div>
+
+<section id="about"><div class="wrap">
+<span class="eyebrow">How I work</span>
+<h2>From first sketch to shipped product.</h2>
+<p class="sub">One developer, one workflow. Design, code and launch stay connected so nothing gets lost in translation.</p>
+
+<div class="row"><div class="txt rv"><span class="eyebrow">01 · Design</span><h3>Interfaces with a point of view.</h3><p>I turn brand and goals into clean, accessible layouts, then prototype motion early so the feel is right before a line of production code.</p><ul><li>Mobile-first, fully responsive</li><li>Design systems and tokens</li><li>Purposeful web animation</li></ul></div>
+<div class="panel rv"><div class="item"><span><span class="dot"></span>Homepage layout</span><span class="tag">Approved</span></div><div class="item"><span><span class="dot"></span>Motion prototype</span><span class="tag">In review</span></div><div class="item"><span><span class="dot"></span>Color + type system</span><span class="tag">Done</span></div></div></div>
+
+<div class="row rev"><div class="txt rv"><span class="eyebrow">02 · Build</span><h3>Code that stays fast and maintainable.</h3><p>React, Next.js and Node on solid foundations: typed, tested and documented, so your team can grow it long after launch.</p><ul><li>Next.js, React, TypeScript</li><li>APIs, auth and payments</li><li>SEO and Core Web Vitals</li></ul></div>
+<div class="panel rv"><div class="item"><span><span class="dot"></span>API routes</span><b>24</b></div><div class="item"><span><span class="dot"></span>Test coverage</span><b>92%</b></div><div class="item"><span><span class="dot"></span>Bundle size</span><b>-41%</b></div></div></div>
+
+<div class="row"><div class="txt rv"><span class="eyebrow">03 · Ship</span><h3>Launch smoothly, then keep improving.</h3><p>Automated deploys, analytics and monitoring from day one. After launch I stay on hand for iteration and support.</p><ul><li>CI/CD and hosting setup</li><li>Analytics and A/B testing</li><li>Ongoing maintenance</li></ul></div>
+<div class="panel rv"><div class="item"><span><span class="dot"></span>Build passed</span><small>42s</small></div><div class="item"><span><span class="dot"></span>Deployed to production</span><small>now</small></div><div class="item"><span><span class="dot"></span>Visitors today</span><b>3,210</b></div></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="stats" id="stats">
+<div><b data-n="60" data-s="+">0</b><span>Projects delivered</span></div>
+<div><b data-n="7" data-s="+">0</b><span>Years of experience</span></div>
+<div><b data-n="35" data-s="">0</b><span>Happy clients</span></div>
+<div><b data-n="99" data-s="%">0</b><span>Avg. Lighthouse score</span></div>
+</div></div></section>
+
+<section id="work" style="padding-top:20px"><div class="wrap" style="text-align:center">
+<span class="eyebrow">Work</span>
+<p class="sub" style="margin-inline:auto">Select Your Package &amp; Build Your Brand…</p>
+<p class="sub" style="margin-inline:auto">Flexible plans for small to fast-growing business. We are transparent and our services are unparalleled.</p>
+<div class="sw" id="sw"><button class="on" data-f="std">Standard Web</button><button data-f="eco">eCommerce Web</button><button data-f="seo">SEO</button></div>
+<div class="grid" id="grid">
+<a href="#contact" class="proj" data-t="std"><div class="price" style="background:linear-gradient(135deg,#0d4238,#25d366)"><i></i></div><div class="pb"><span class="tag">Standard Web</span><h4>Starter Plan</h4><p>Per Standard WebSite</p><ul><li>Mobile Responsive Custom Design</li><li>Hero Banner / Image Sliders</li><li>Standard Design Layout</li><li>Free Web Hosting (First Year)</li><li>SSL Certificate, Trust Seal &amp; Firewall</li><li>Single Page Scroll Site Or Three Pages Site</li><li>One Round Of Revisions</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="std"><div class="price" style="background:linear-gradient(135deg,#0d4238,#25d366)"><i></i></div><div class="pb"><span class="tag">Standard Web</span><h4>Advance Plan</h4><p>Per Standard WebSite</p><ul><li>Mobile Responsive Custom Design</li><li>Banner (Video Back) / Image Sliders</li><li>Advanced Design Layout</li><li>Free Web Hosting (First Year)</li><li>Two Emails (ex: info@yourdomain.com)</li><li>Advance Scroll Or Three To Five Pages Site</li><li>Two Rounds Of Revisions</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="std"><div class="price" style="background:linear-gradient(135deg,#0d4238,#25d366)"><i></i></div><div class="pb"><span class="tag">Standard Web</span><h4>Premium Plan</h4><p>Per Standard WebSite</p><ul><li>Free Logo Design (One Round Of Revision)</li><li>Banner (Video Back) / Image Sliders</li><li>Advanced Design Layout &amp; Mega Menu</li><li>Three Emails (ex: info@yourdomain.com)</li><li>Analytics Integration &amp; Traffic Reports</li><li>Advance Scroll Or Five To Ten Pages Site</li><li>Three Rounds Of Revisions</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="eco" style="display:none"><div class="price" style="background:linear-gradient(135deg,#9a3412,#fbbf24)"><i></i></div><div class="pb"><span class="tag">eCommerce Web</span><h4>Starter Plan</h4><p>Per eCommerce WebSite</p><ul><li>Mobile Responsive Custom Design</li><li>Up To 30 Products &amp; 10 Products Added</li><li>One Payment Gateway Integration</li><li>Coupons, Discounts, Up &amp; Cross Selling</li><li>Free Web Hosting (First Year)</li><li>Three Pages Web Site</li><li>One Round Of Revisions</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="eco" style="display:none"><div class="price" style="background:linear-gradient(135deg,#9a3412,#fbbf24)"><i></i></div><div class="pb"><span class="tag">eCommerce Web</span><h4>Advance Plan</h4><p>Per eCommerce WebSite</p><ul><li>Up To 50 Products &amp; 20 Products Added</li><li>One Payment Gateway Integration</li><li>Live Chat Support System Integration</li><li>Custom Shipping &amp; Customized Check-Out</li><li>Two Emails (ex: info@yourdomain.com)</li><li>Three To Five Pages Web Site</li><li>Two Rounds Of Revisions</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="eco" style="display:none"><div class="price" style="background:linear-gradient(135deg,#9a3412,#fbbf24)"><i></i></div><div class="pb"><span class="tag">eCommerce Web</span><h4>Premium Plan</h4><p>Per eCommerce WebSite</p><ul><li>Free Logo Design (One Round Of Revision)</li><li>Up To 100 Products &amp; 30 Products Added</li><li>Two Payment Gateway Integration</li><li>Printable Invoice &amp; Custom Inquiry System</li><li>Advanced Design Layout &amp; Mega Menu</li><li>Five To Ten Pages Web Site</li><li>Three Rounds Of Revisions</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="seo" style="display:none"><div class="price" style="background:linear-gradient(135deg,#1f3a8a,#60a5fa)"><i></i></div><div class="pb"><span class="tag">SEO</span><h4>Starter Plan</h4><p>Based On 3 Page Site · One Month</p><ul><li>Website Audit &amp; Custom SEO Strategy</li><li>Keyword Research &amp; Link Building</li><li>On-Page SEO &amp; Off-Page SEO Setup</li><li>Webmaster Tools &amp; Search Console Setup</li><li>Analytics Integration &amp; Traffic Reports</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="seo" style="display:none"><div class="price" style="background:linear-gradient(135deg,#1f3a8a,#60a5fa)"><i></i></div><div class="pb"><span class="tag">SEO</span><h4>Advance Plan</h4><p>Based On 3 Page Site · Three Months</p><ul><li>Website Audit &amp; Custom SEO Strategy</li><li>Keyword Research &amp; Link Building</li><li>On-Page SEO &amp; Off-Page SEO Setup</li><li>Webmaster Tools &amp; Search Console Setup</li><li>Analytics Integration &amp; Traffic Reports</li></ul><span class="quote">Get Quote</span></div></a>
+<a href="#contact" class="proj" data-t="seo" style="display:none"><div class="price" style="background:linear-gradient(135deg,#1f3a8a,#60a5fa)"><i></i></div><div class="pb"><span class="tag">SEO</span><h4>Premium Plan</h4><p>Based On 3 Page Site · Six Months</p><ul><li>Website Audit &amp; Custom SEO Strategy</li><li>Keyword Research &amp; Link Building</li><li>On-Page SEO &amp; Off-Page SEO Setup</li><li>Webmaster Tools &amp; Search Console Setup</li><li>Analytics Integration &amp; Traffic Reports</li></ul><span class="quote">Get Quote</span></div></a>
+</div></div></section>
+
+<section id="plans" style="padding-top:20px"><div class="wrap" style="text-align:center">
+<span class="eyebrow">Packages</span>
+<p class="sub" style="margin-inline:auto">Simple, transparent pricing.</p>
+<p class="sub" style="margin-inline:auto">Fixed-scope packages so you always know the cost. Custom quotes available.</p>
+<div class="plans" style="text-align:left">
+<div class="plan"><h3>Launch<small> [Start From]</small></h3><div class="price">$300<small> / AI-Project</small></div><small style="color:var(--mut)">Fast Delivery </small><ul><li>Up to 5 sections</li><li>Basic animation</li><li>SEO setup</li><li>2 revision rounds</li></ul><a class="btn ghost" href="#contact">Get started</a></div>
+<div class="plan pop"><h3>Studio<small> [Start From]</small></h3><div class="price">$1,350<small> / CMS-Project</small></div><small style="color:var(--mut)">Brand Website</small><ul><li>Up to 10 pages</li><li>Advanced scroll animation</li><li>CMS integration</li><li>Analytics + performance tuning</li></ul><a class="btn" href="#contact">Get started</a></div>
+<div class="plan"><h3>Product<small> [Start From]</small></h3><div class="price">Custom Forte</div><small style="color:var(--mut)">Full Web App or Platform</small><ul><li>Build from scratch</li><li>Auth, database and API</li><li>Payments and dashboards</li><li>CI/CD and monitoring</li></ul><a class="btn ghost" href="#contact">Request A Quote</a></div>
+</div></div></section>
+
+<section id="contact" style="padding-top:20px"><div class="wrap"><div class="final">
+<div class="blob" style="width:260px;height:260px;left:-60px;top:-60px"></div><div class="blob" style="width:300px;height:300px;right:-80px;bottom:-100px"></div>
+<h2>Ready to build something great together?</h2>
+<p>Tell me about your idea. I usually reply within 24 hours with a plan and a quote.</p>
+<div class="cta"><a class="btn" href="mailto:911xinfo@gmail.com">911xinfo@gmail.com</a><a class="btn ghost" href="#top">Back to top ↑</a></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><b class="logo"><a href="https://www.911x.io" target="_blank">www<i>.</i>911x<i>.</i>io</a></b>
+<nav><a href="https://x.com/911xio" target="_blank">X</a><a href="https://www.linkedin.com/company/911xio" target="_blank">LinkedIn</a><a href="https://www.facebook.com/911xio" target="_blank">Facebook</a><a href="https://www.youtube.com/@911xio" target="_blank">Youtube</a></nav>
+<div>© 2027 Roshan Weerakkodi. Designed and built with care.</div></div></footer></div>
+<div class="ring" id="ring"></div>
+<a class="fab" href="https://wa.link/fjt5mv" target="_blank" aria-label="Chat">💬</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+var nav=document.getElementById('nav');
+document.getElementById('burger').onclick=function(){nav.classList.toggle('open')};
+nav.querySelectorAll('.links a').forEach(function(a){a.onclick=function(){nav.classList.remove('open')}});
+var mqT,skills=['HTML','XML','CSS','Sass','JavaScript','TypeScript','JSX','AJAX','PHP','Go','Python','jQuery','Node','Angular','React','Flux','Redux','Webpack','Gulp','D3.JS','Tailwind','Bootstrap','Material-UI','Semantic-UI','Styled-Components','CssModules','Express.JS','Meteor.JS','Next.JS','Gatsby.JS','GSAP','Three.js','Laravel','Symfony','CodeIgniter','Yii','Drupal','Joomla','Typo3','WordPress','WooCommerce','Sylius','OpenCart','MySQL','MariaDB','PostgreSQL','MongoDB','Firebase','Git','GitHub','Docker','Kubernetes','Jenkins','CircleCI','Selenium Web Driver','Jest','Mocha','Cypress','SoapUI','REST API','GraphQL (Apollo)','Stripe','Vercel','SEO & SEM','WCAG 2.0'];
+var t=document.getElementById('track');var one=skills.map(function(s){return '<span>'+s+'</span>'}).join('');t.innerHTML='<div class="grp">'+one+'</div><div class="grp" aria-hidden="true">'+one+'</div>';
+// split headline into words
+var h=document.getElementById('h1');
+function split(n){Array.from(n.childNodes).forEach(function(c){
+ if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){
+  if(!p.trim()){f.appendChild(document.createTextNode(p));return}
+  var w=document.createElement('span');w.className='w';var s=document.createElement('span');s.textContent=p;w.appendChild(s);f.appendChild(w)});
+  n.replaceChild(f,c)}else if(c.nodeType===1&&c.tagName==='EM'){split(c)}})}
+split(h);
+var cv=document.getElementById('globe'),cx=cv.getContext('2d'),S=0,D=1,G={rot:-1.4,off:0,ty:0},vis=true,TL=.38,ct=Math.cos(TL),st=Math.sin(TL);
+var LD={1:[[12,17],[20,27]],2:[[10,18],[20,27],[44,52]],3:[[2,18],[21,26],[30,35],[36,59]],4:[[2,13],[17,19],[24,25],[30,35],[36,59]],5:[[6,13],[18,19],[29,30],[31,58]],6:[[7,20],[29,57]],7:[[8,18],[30,52],[56,57]],8:[[8,18],[29,40],[41,54],[56,57]],9:[[9,17],[29,43],[44,54]],10:[[9,14],[29,42],[43,46],[47,53]],11:[[10,14],[29,41],[43,46],[48,52]],12:[[14,16],[29,40],[44,45],[49,52]],13:[[16,21],[29,39],[50,51]],14:[[18,24],[31,38],[49,56]],15:[[18,26],[32,38],[50,57]],16:[[18,25],[32,38],[52,58]],17:[[18,24],[32,38],[54,58]],18:[[19,24],[32,37],[52,59]],19:[[19,23],[32,37],[52,59]],20:[[19,22],[33,36],[52,58]],21:[[19,21],[53,57],[59,59]],22:[[19,21],[58,59]],23:[[19,20]],26:[[0,59]],27:[[0,59]],28:[[0,59]],29:[[0,59]]};
+function land(la,lo){var r=Math.floor((90-la)/6),c=Math.floor((lo+180)/6)%60,a=LD[r];if(!a)return false;for(var i=0;i<a.length;i++)if(c>=a[i][0]&&c<=a[i][1])return true;return false}
+function vec(la,lo){la*=Math.PI/180;lo*=Math.PI/180;return [Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+var P=[],N=2800,i;
+for(i=0;i<N;i++){var yy=1-2*(i+.5)/N,la=Math.asin(yy)*180/Math.PI,lo=((i*137.508)%360)-180;P.push({v:vec(la,lo),l:land(la,lo)})}
+var CV=[[6.9,79.9],[51.5,-0.1],[40.7,-74],[1.3,103.8],[-33.9,151.2],[25.2,55.3]].map(function(c){return vec(c[0],c[1])});
+function tf(v,k){var s=Math.sin(G.rot+G.off),c=Math.cos(G.rot+G.off),x=v[0]*c+v[2]*s,z=-v[0]*s+v[2]*c,y=v[1];return [x*k,(y*ct-z*st)*k,(y*st+z*ct)*k]}
+function fit(){D=Math.min(window.devicePixelRatio||1,2);S=cv.clientWidth;cv.width=cv.height=Math.round(S*D)}
+function draw(){if(!S)return;ct=Math.cos(TL+G.ty);st=Math.sin(TL+G.ty);var R=S*.36,C=S/2,t=performance.now()/1000,j,k,p,q,g;
+cx.setTransform(D,0,0,D,0,0);cx.clearRect(0,0,S,S);
+g=cx.createRadialGradient(C,C,R*.9,C,C,C);g.addColorStop(0,'rgba(37,211,102,.32)');g.addColorStop(.45,'rgba(37,211,102,.10)');g.addColorStop(1,'rgba(37,211,102,0)');cx.fillStyle=g;cx.beginPath();cx.arc(C,C,C,0,7);cx.fill();
+g=cx.createRadialGradient(C-R*.3,C-R*.3,R*.1,C,C,R);g.addColorStop(0,'#0f4a3e');g.addColorStop(1,'#031210');cx.beginPath();cx.arc(C,C,R,0,7);cx.fillStyle=g;cx.fill();cx.strokeStyle='rgba(37,211,102,.5)';cx.lineWidth=1.5;cx.stroke();
+var sz=S/560;
+for(j=0;j<P.length;j++){p=P[j];q=tf(p.v,1);if(q[2]<=0)continue;var a=Math.pow(q[2],.6),r=(p.l?1.8:1.1)*sz;
+cx.fillStyle=p.l?'rgba(61,230,150,'+(.3+.7*a)+')':'rgba(120,200,170,'+(.07+.12*a)+')';cx.fillRect(C+q[0]*R-r,C-q[1]*R-r,r*2,r*2)}
+cx.lineWidth=1.4;cx.setLineDash([6,6]);cx.lineDashOffset=-t*18;cx.strokeStyle='rgba(37,211,102,.75)';
+for(j=1;j<CV.length;j++){var A=CV[0],B=CV[j],om=Math.acos(Math.max(-1,Math.min(1,A[0]*B[0]+A[1]*B[1]+A[2]*B[2]))),on=false;cx.beginPath();
+for(k=0;k<=40;k++){var u=k/40,s1=Math.sin((1-u)*om)/Math.sin(om),s2=Math.sin(u*om)/Math.sin(om),v=[A[0]*s1+B[0]*s2,A[1]*s1+B[1]*s2,A[2]*s1+B[2]*s2];q=tf(v,1+.22*Math.sin(Math.PI*u));
+if(q[2]<=0){on=false;continue}var X=C+q[0]*R,Y=C-q[1]*R;if(on)cx.lineTo(X,Y);else{cx.moveTo(X,Y);on=true}}cx.stroke()}
+cx.setLineDash([]);
+for(j=0;j<CV.length;j++){q=tf(CV[j],1);if(q[2]<=0)continue;var X2=C+q[0]*R,Y2=C-q[1]*R,f=(t*.7+j*.3)%1;
+cx.beginPath();cx.arc(X2,Y2,(3+f*14)*sz*1.2,0,7);cx.strokeStyle='rgba(37,211,102,'+(1-f)*.8+')';cx.lineWidth=1.2;cx.stroke();
+cx.beginPath();cx.arc(X2,Y2,3.2*sz*1.2,0,7);cx.fillStyle='#25d366';cx.fill()}}
+fit();window.addEventListener('resize',fit);draw();
+if(!window.gsap||!window.ScrollTrigger){return}
+gsap.registerPlugin(ScrollTrigger);
+new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+gsap.ticker.add(function(){if(vis)draw()});
+var mm=gsap.matchMedia();
+mm.add('(prefers-reduced-motion: no-preference)',function(){
+ var tl=gsap.timeline({defaults:{ease:'power3.out'}});
+ gsap.to(G,{rot:G.rot+Math.PI*2,duration:60,ease:'none',repeat:-1});
+ gsap.from('#globe',{scale:.55,opacity:0,duration:1.8,ease:'power3.out',delay:.3});
+ gsap.from('#type',{y:20,opacity:0,duration:.6,delay:1});
+ var roles=['Full-Stack Web Developer','Front-End Engineer','UI/UX Craftsman','Computer Enthusiast','Problem Solver'],ty=document.getElementById('typed');
+ function typeRole(i){var s=roles[i%roles.length],o={n:0};
+  function set(){ty.textContent=s.slice(0,Math.round(o.n))}
+  gsap.to(o,{n:s.length,duration:s.length*.07,ease:'none',onUpdate:set,onComplete:function(){
+   gsap.to(o,{n:0,duration:s.length*.035,delay:1.6,ease:'none',onUpdate:set,onComplete:function(){typeRole(i+1)}})}})}
+ gsap.delayedCall(1.6,function(){ty.textContent='';typeRole(0)});
+ tl.from('#pill',{y:20,opacity:0,duration:.6})
+   .from('#h1 .w span',{yPercent:110,rotate:4,duration:.9,stagger:.06},'-=.3')
+   .from('#lead',{y:24,opacity:0,duration:.7},'-=.5')
+   .from('#cta .btn',{y:20,opacity:0,scale:.9,stagger:.12,duration:.6},'-=.4')
+   .from('.card',{y:80,opacity:0,scale:.9,rotate:function(i){return i%2?4:-4},stagger:.12,duration:1,ease:'back.out(1.4)'},'-=.5');
+ document.querySelectorAll('.card').forEach(function(c,i){
+  gsap.to(c,{y:(i%2?-1:1)*12,duration:2.4+i*.3,repeat:-1,yoyo:true,ease:'sine.inOut',delay:1.5})});
+ // mouse parallax
+ var st=document.getElementById('stage');
+ if(window.matchMedia('(hover:hover) and (min-width:901px)').matches){
+  window.addEventListener('mousemove',function(e){
+   var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+   document.querySelectorAll('.card').forEach(function(c){var d=+c.dataset.d;
+    gsap.to(c,{x:x*d,rotateY:x*8,duration:.8,overwrite:'auto',ease:'power2.out',transformPerspective:800})})})}
+ // marquee
+ mqT=gsap.to(t,{xPercent:-50,duration:110,ease:'none',repeat:-1});
+ // scroll reveals
+ gsap.utils.toArray('.rv').forEach(function(el){
+  var isP=el.classList.contains('panel');
+  gsap.from(el,{y:60,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%'}});
+  if(isP){gsap.from(el.querySelectorAll('.item'),{x:40,opacity:0,stagger:.15,duration:.7,scrollTrigger:{trigger:el,start:'top 80%'}})}});
+ gsap.from('#about h2,#work h2,#plans h2',{y:40,opacity:0,duration:.9,scrollTrigger:{trigger:'#about',start:'top 80%'}});
+ gsap.utils.toArray('#work h2,#plans h2,.final h2').forEach(function(e){gsap.from(e,{y:40,opacity:0,duration:.9,scrollTrigger:{trigger:e,start:'top 88%'}})});
+ gsap.from('.stats',{scale:.92,opacity:0,borderRadius:'80px',duration:1,ease:'power3.out',scrollTrigger:{trigger:'.stats',start:'top 85%'}});
+ document.querySelectorAll('[data-n]').forEach(function(b){
+  var o={v:0},n=+b.dataset.n,s=b.dataset.s;
+  gsap.to(o,{v:n,duration:2,ease:'power2.out',scrollTrigger:{trigger:b,start:'top 90%'},onUpdate:function(){b.textContent=Math.round(o.v)+s}})});
+ gsap.from('.proj',{y:70,opacity:0,stagger:.12,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'#grid',start:'top 85%'}});
+ gsap.from('.plan',{y:70,opacity:0,stagger:.15,duration:.9,scrollTrigger:{trigger:'.plans',start:'top 85%'}});
+ gsap.from('.final',{y:60,opacity:0,scale:.95,duration:1,scrollTrigger:{trigger:'.final',start:'top 88%'}});
+ gsap.to('.blob',{y:-40,x:30,duration:5,repeat:-1,yoyo:true,ease:'sine.inOut',stagger:1});
+ // hover tilt on project cards
+ document.querySelectorAll('.proj').forEach(function(p){
+  p.addEventListener('mousemove',function(e){var r=p.getBoundingClientRect();
+   gsap.to(p,{rotateY:((e.clientX-r.left)/r.width-.5)*8,rotateX:-((e.clientY-r.top)/r.height-.5)*8,transformPerspective:900,duration:.4})});
+  p.addEventListener('mouseleave',function(){gsap.to(p,{rotateX:0,rotateY:0,duration:.6})})});
+ // filter
+ document.querySelectorAll('#sw button').forEach(function(b){b.onclick=function(){
+  document.querySelectorAll('#sw button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  var f=b.dataset.f;document.querySelectorAll('.proj').forEach(function(p){
+   if(p.dataset.t===f){p.style.display='';gsap.fromTo(p,{opacity:0,y:30,scale:.95},{opacity:1,y:0,scale:1,duration:.5,ease:'power3.out',overwrite:true})}
+   else{gsap.killTweensOf(p);p.style.display='none'}})}});
+ // progress bar
+ gsap.to('#bar',{scaleX:1,ease:'none',scrollTrigger:{scrub:.3,start:0,end:'max'}});
+ gsap.to('.fab',{scale:1.1,repeat:-1,yoyo:true,duration:1,ease:'sine.inOut'});
+});
+mm.add('(prefers-reduced-motion: no-preference)',function(){
+ var B=document.querySelector('.below'),i;
+ gsap.utils.toArray('.orb').forEach(function(o,i){
+  gsap.to(o,{x:(i%2?-1:1)*80,y:60,duration:7+i*2,repeat:-1,yoyo:true,ease:'sine.inOut'});
+  gsap.to(o,{yPercent:-40+i*12,ease:'none',scrollTrigger:{trigger:B,start:'top bottom',end:'bottom top',scrub:1}})});
+ gsap.to('.gridbg,.gridhi',{backgroundPositionY:'-320px',ease:'none',scrollTrigger:{trigger:B,start:'top bottom',end:'bottom top',scrub:true}});
+ var dc=document.getElementById('dots'),rn=gsap.utils.random;
+ for(i=0;i<60;i++){var d=document.createElement('i'),s=rn(2,4);d.style.cssText='left:'+rn(0,100)+'%;top:'+rn(0,100)+'%;width:'+s+'px;height:'+s+'px';dc.appendChild(d);
+  gsap.fromTo(d,{opacity:0},{opacity:rn(.3,.8),y:-rn(60,160),duration:rn(3,7),repeat:-1,yoyo:true,ease:'sine.inOut',delay:rn(0,4)})}
+ document.querySelectorAll('.panel,.proj,.plan,.item,.stats>div,.final,.card,.nav').forEach(function(e){e.classList.add('glow')});
+ if(!window.matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+ var sp=document.querySelector('.spot'),ring=document.getElementById('ring');
+ var rx=gsap.quickTo(ring,'x',{duration:.25,ease:'power3'}),ry=gsap.quickTo(ring,'y',{duration:.25,ease:'power3'}),sx=gsap.quickTo(sp,'x',{duration:.6,ease:'power3'}),sy=gsap.quickTo(sp,'y',{duration:.6,ease:'power3'});
+var on=0,W=document.documentElement,gO=gsap.quickTo(G,'off',{duration:1.2,ease:'power3'}),gT=gsap.quickTo(G,'ty',{duration:1.2,ease:'power3'});
+ W.addEventListener('mouseenter',function(){on=1;gsap.to([sp,ring],{opacity:1,duration:.4})});
+ W.addEventListener('mouseleave',function(){on=0;gsap.to([sp,ring],{opacity:0,duration:.4})});
+ W.addEventListener('mousemove',function(e){if(!on){on=1;gsap.to([sp,ring],{opacity:1,duration:.4})}
+  gO((e.clientX/innerWidth-.5)*.9);gT((e.clientY/innerHeight-.5)*.5);
+  var r=B.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  sx(x);sy(y);rx(e.clientX);ry(e.clientY);
+  B.style.setProperty('--sx',x+'px');B.style.setProperty('--sy',y+'px');
+  var g=e.target.closest('.glow');if(g){var b=g.getBoundingClientRect();g.style.setProperty('--mx',(e.clientX-b.left)+'px');g.style.setProperty('--my',(e.clientY-b.top)+'px')}});
+ W.addEventListener('mouseover',function(e){var h=e.target.closest('a,button,.proj,.plan,.panel,.card,.pill');gsap.to(ring,{scale:h?1.9:1,backgroundColor:h?'rgba(37,211,102,.14)':'rgba(37,211,102,0)',duration:.3})});
+ document.querySelectorAll('.btn').forEach(function(b){
+  b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.3,y:(e.clientY-r.top-r.height/2)*.4,duration:.3,ease:'power2.out'})});
+  b.addEventListener('mouseleave',function(){gsap.to(b,{x:0,y:0,duration:.8,ease:'elastic.out(1,.4)'})})});
+ document.querySelectorAll('.panel').forEach(function(p){
+  var it=p.querySelectorAll('.item');
+  p.addEventListener('mousemove',function(e){var r=p.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;
+   gsap.to(p,{rotateY:nx*10,rotateX:-ny*10,transformPerspective:900,duration:.4});
+   gsap.to(it,{x:nx*18,y:ny*10,duration:.5,stagger:.04})});
+  p.addEventListener('mouseleave',function(){gsap.to(p,{rotateX:0,rotateY:0,duration:.7});gsap.to(it,{x:0,y:0,duration:.7})})});
+ document.querySelectorAll('.plan').forEach(function(p){
+  var base=p.classList.contains('pop')?-10:0;
+  p.addEventListener('mouseenter',function(){gsap.to(p,{y:base-10,duration:.4,ease:'power2.out'})});
+  p.addEventListener('mouseleave',function(){gsap.to(p,{y:base,duration:.5,ease:'power2.out'})})});
+ document.querySelectorAll('.card').forEach(function(c){
+  c.addEventListener('mouseenter',function(){gsap.to(c,{scale:1.06,duration:.35,ease:'power2.out'})});
+  c.addEventListener('mouseleave',function(){gsap.to(c,{scale:1,duration:.5,ease:'power2.out'})})});
+ var mqe=document.querySelector('.mq');
+ mqe.addEventListener('mouseenter',function(){gsap.to(mqT,{timeScale:.15,duration:.6})});
+ mqe.addEventListener('mouseleave',function(){gsap.to(mqT,{timeScale:1,duration:.6})});
+ document.querySelectorAll('.links a,.logo').forEach(function(a){
+  a.addEventListener('mousemove',function(e){var r=a.getBoundingClientRect();gsap.to(a,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.5,duration:.3})});
+  a.addEventListener('mouseleave',function(){gsap.to(a,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'})})});
+});
+})();
+</script>
+</body>
+</html>
