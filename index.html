@@ -168,7 +168,7 @@ section{padding:60px 0}.c4,.c5{display:none}#globe{position:static;transform:non
 <div class="wrap hero">
 <span class="pill" id="pill">● AVAILABLE FOR NEW PROJECTS</span>
 <h1 id="h1">I build fast, beautiful <em>web products</em> that people love.</h1>
-<div class="type" id="type">I’m Roshan, a <span id="typed">Full-Stack Web Developer</span><i class="caret"></i></div>
+<div class="type" id="type">I’m Roshan, a <span id="typed">Full-Stack Developer</span><i class="caret"></i></div>
 <p class="lead" id="lead">Full-stack developer crafting responsive websites, web apps and animated interfaces for ambitious brands and startups.</p>
 <div class="cta" id="cta"><a class="btn" href="#work">See how works →</a><a class="btn ghost" href="#contact">Let’s talk</a></div>
 <div class="stage" id="stage">
@@ -190,10 +190,10 @@ section{padding:60px 0}.c4,.c5{display:none}#globe{position:static;transform:non
 <div class="row"><div class="txt rv"><span class="eyebrow">01 · Design</span><h3>Interfaces with a point of view.</h3><p>I turn brand and goals into clean, accessible layouts, then prototype motion early so the feel is right before a line of production code.</p><ul><li>Mobile-first, fully responsive</li><li>Design systems and tokens</li><li>Purposeful web animation</li></ul></div>
 <div class="panel rv"><div class="item"><span><span class="dot"></span>Homepage layout</span><span class="tag">Approved</span></div><div class="item"><span><span class="dot"></span>Motion prototype</span><span class="tag">In review</span></div><div class="item"><span><span class="dot"></span>Color + type system</span><span class="tag">Done</span></div></div></div>
 
-<div class="row rev"><div class="txt rv"><span class="eyebrow">02 · Build</span><h3>Code that stays fast and maintainable.</h3><p>React, Next.js and Node on solid foundations: typed, tested and documented, so your team can grow it long after launch.</p><ul><li>Next.js, React, TypeScript</li><li>APIs, auth and payments</li><li>SEO and Core Web Vitals</li></ul></div>
+<div class="row rev"><div class="txt rv"><span class="eyebrow">02 · Build</span><h3>Code that stays fast and maintainable.</h3><p>Latest technology stack on solid foundations: typed, tested and documented, so your team can grow it long after launch.</p><ul><li>Newest web tech stack</li><li>APIs, auth and payments</li><li>SEO and Core Web Vitals</li></ul></div>
 <div class="panel rv"><div class="item"><span><span class="dot"></span>API routes</span><b>24</b></div><div class="item"><span><span class="dot"></span>Test coverage</span><b>92%</b></div><div class="item"><span><span class="dot"></span>Bundle size</span><b>-41%</b></div></div></div>
 
-<div class="row"><div class="txt rv"><span class="eyebrow">03 · Ship</span><h3>Launch smoothly, then keep improving.</h3><p>Automated deploys, analytics and monitoring from day one. After launch I stay on hand for iteration and support.</p><ul><li>CI/CD and hosting setup</li><li>Analytics and A/B testing</li><li>Ongoing maintenance</li></ul></div>
+<div class="row"><div class="txt rv"><span class="eyebrow">03 · Ship</span><h3>Launch smoothly, then keep improving.</h3><p>Automated deploys, analytics and monitoring from day one. After launch I stay on hand for iteration and support.</p><ul><li>Domain name and hosting setup</li><li>Analytics and A/B testing</li><li>Ongoing maintenance</li></ul></div>
 <div class="panel rv"><div class="item"><span><span class="dot"></span>Build passed</span><small>42s</small></div><div class="item"><span><span class="dot"></span>Deployed to production</span><small>now</small></div><div class="item"><span><span class="dot"></span>Visitors today</span><b>3,210</b></div></div></div>
 </div></section>
 
@@ -235,7 +235,7 @@ section{padding:60px 0}.c4,.c5{display:none}#globe{position:static;transform:non
 <div class="blob" style="width:260px;height:260px;left:-60px;top:-60px"></div><div class="blob" style="width:300px;height:300px;right:-80px;bottom:-100px"></div>
 <h2>Ready to build something great together?</h2>
 <p>Tell me about your idea. I usually reply within 24 hours with a plan and a quote.</p>
-<div class="cta"><a class="btn" href="mailto:911xinfo@gmail.com">911xinfo@gmail.com</a><a class="btn ghost" href="#top">Back to top ↑</a></div>
+<div class="cta"><a class="btn" href="mailto:911xinfo@gmail.com">911xinfo@gmail.com</a><a class="btn ghost" id="toTop" href="#top">Back to top ↑</a></div>
 </div></div></section>
 </main>
 
@@ -297,7 +297,7 @@ mm.add('(prefers-reduced-motion: no-preference)',function(){
  gsap.to(G,{rot:G.rot+Math.PI*2,duration:60,ease:'none',repeat:-1});
  gsap.from('#globe',{scale:.55,opacity:0,duration:1.8,ease:'power3.out',delay:.3});
  gsap.from('#type',{y:20,opacity:0,duration:.6,delay:1});
- var roles=['Full-Stack Web Developer','Front-End Engineer','UI/UX Craftsman','Computer Enthusiast','Problem Solver'],ty=document.getElementById('typed');
+ var roles=['Full-Stack Developer','Front-End Engineer','UI/UX Craftsman','Computer Enthusiast','Problem Solver'],ty=document.getElementById('typed');
  function typeRole(i){var s=roles[i%roles.length],o={n:0};
   function set(){ty.textContent=s.slice(0,Math.round(o.n))}
   gsap.to(o,{n:s.length,duration:s.length*.07,ease:'none',onUpdate:set,onComplete:function(){
@@ -395,6 +395,18 @@ var on=0,W=document.documentElement,gO=gsap.quickTo(G,'off',{duration:1.2,ease:'
   a.addEventListener('mousemove',function(e){var r=a.getBoundingClientRect();gsap.to(a,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.5,duration:.3})});
   a.addEventListener('mouseleave',function(){gsap.to(a,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'})})});
 });
+})();
+</script>
+<script>
+(function(){
+ var b=document.getElementById('toTop');
+ if(!b)return;
+ b.addEventListener('click',function(e){
+  e.preventDefault();
+  try{window.scrollTo({top:0,behavior:'smooth'})}catch(x){window.scrollTo(0,0)}
+  // fallback for mobile browsers that ignore smooth scrolling
+  setTimeout(function(){if((window.pageYOffset||document.documentElement.scrollTop)>5){document.documentElement.scrollTop=0;document.body.scrollTop=0}},700);
+ });
 })();
 </script>
 </body>
